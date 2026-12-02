@@ -1,213 +1,212 @@
 {
- "lang": "es",
- "locale": "es_ES",
- "ogLocale": "es_ES",
- "pathPrefix": "../",
- "countryName": "España",
- "brand_sub": "Pesca esportiva · Vilanova i la Geltrú",
- "nav": {
-  "s1": "La tienda",
-  "s2": "Qué encontrarás",
-  "s3": "Cómo comprar",
-  "s4": "Detrás del mostrador",
-  "s5": "Opiniones",
-  "contact": "Contacto",
-  "skip": "Ve al contenido principal",
-  "label": "Navegación principal"
- },
- "hero": {
-  "eyebrow": "Carrer de la Llibertat, 132 · Vilanova i la Geltrú",
-  "title": "Pesca esportiva, amb qui la practica",
-  "subtitle": "Cañas, carretes, cebos y el consejo de quien pesca: la tienda donde se explica qué usar, qué se puede pescar y qué está prohibido.",
-  "ctaPrimary": "Llamar a la tienda",
-  "ctaSecondary": "Cómo llegar",
-  "fact1": "Cañas, carretes e hilos",
-  "fact2": "Cebos vivos y artificiales",
-  "fact3": "Consejo de pesca en la zona",
-  "viewOnGoogle": "Ver la ficha en Google",
-  "photoAlt": "Interior de la tienda de pesca, con cañas y carretes",
-  "photoCredit": "Foto",
-  "headline": "Pesca deportiva, con quien la practica"
- },
- "about": {
-  "eyebrow": "La tienda",
-  "title": "Una tienda que te dice qué usar",
-  "lead": "Oriol Miquel Pesca Esportiva es una tienda de pesca en la calle de la Llibertat, en Vilanova. Es la referencia de la comarca para quien pesca desde la costa o desde tierra.",
-  "body1": "Aquí no se vende material y ya está. Si llegas con una duda —qué cebo para esta época, qué caña para empezar, qué se puede pescar y qué no—, se te responde con lo que funciona en la costa del Garraf, no con lo que dice el catálogo.",
-  "body2": "Los clientes destacan justamente eso: que te explican los permisos, las especies protegidas y el material que necesita un principiante, sin venderle lo que no le hace falta.",
-  "fact1Label": "On som",
-  "fact1Value": "Carrer de la Llibertat",
-  "fact2Label": "Especialitat",
-  "fact2Value": "Pesca esportiva",
-  "fact3Label": "Consell",
-  "fact3Value": "De qui hi pesca",
-  "fact4Label": "Material",
-  "fact4Value": "Per a tot nivell"
- },
- "features": {
-  "eyebrow": "Qué encontrarás",
-  "title": "Lo que hay en la tienda",
-  "lead": "Material para pescar desde la costa, desde tierra o desde embarcación, con lo que se usa de verdad en la comarca.",
-  "items": {
-   "p1": {
-    "title": "Cañas y carretes",
-    "text": "Desde conjuntos para empezar hasta material más técnico, elegidos para la pesca de aquí."
-   },
-   "p2": {
-    "title": "Hilos, anzuelos y plomos",
-    "text": "El consumible que hay que reponer a menudo, con las medidas que se usan en la zona."
-   },
-   "p3": {
-    "title": "Cebos",
-    "text": "Cebo vivo cuando lo hay y artificiales para las especies de la costa."
-   },
-   "p4": {
-    "title": "Accesorios",
-    "text": "Terminales, mosquetones, cajas, agujas y las herramientas que hacen falta junto al agua."
-   },
-   "p5": {
-    "title": "Permisos y normas",
-    "text": "Qué hace falta para pescar, qué especies están protegidas y qué tallas mínimas hay."
-   },
-   "p6": {
-    "title": "Para empezar",
-    "text": "Un conjunto básico que funciona, sin tener que comprar diez piezas por separado."
-   }
+  "lang": "es",
+  "locale": "es_ES",
+  "ogLocale": "es_ES",
+  "pathPrefix": "../",
+  "countryName": "España",
+  "brand_sub": "Pesca esportiva · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "La tienda",
+    "s2": "Qué encontrarás",
+    "s3": "Cómo comprar",
+    "s4": "Detrás del mostrador",
+    "s5": "Opiniones",
+    "contact": "Contacto",
+    "skip": "Ve al contenido principal",
+    "label": "Navegación principal"
+  },
+  "hero": {
+    "eyebrow": "Carrer de la Llibertat, 132 · Vilanova i la Geltrú",
+    "title": "Pesca esportiva, amb qui la practica",
+    "subtitle": "Cañas, carretes, cebos y el consejo de quien pesca: la tienda donde se explica qué usar, qué se puede pescar y qué está prohibido.",
+    "ctaPrimary": "Llamar a la tienda",
+    "ctaSecondary": "Cómo llegar",
+    "fact1": "Cañas, carretes e hilos",
+    "fact2": "Cebos vivos y artificiales",
+    "fact3": "Consejo de pesca en la zona",
+    "viewOnGoogle": "Ver la ficha en Google",
+    "photoAlt": "Interior de la tienda de pesca, con cañas y carretes",
+    "photoCredit": "Foto",
+    "headline": "Pesca deportiva, con quien la practica"
+  },
+  "about": {
+    "eyebrow": "La tienda",
+    "title": "Una tienda que te dice qué usar",
+    "lead": "Oriol Miquel Pesca Esportiva es una tienda de pesca en la calle de la Llibertat, en Vilanova. Es la referencia de la comarca para quien pesca desde la costa o desde tierra.",
+    "body1": "Aquí no se vende material y ya está. Si llegas con una duda —qué cebo para esta época, qué caña para empezar, qué se puede pescar y qué no—, se te responde con lo que funciona en la costa del Garraf, no con lo que dice el catálogo.",
+    "body2": "Los clientes destacan justamente eso: que te explican los permisos, las especies protegidas y el material que necesita un principiante, sin venderle lo que no le hace falta.",
+    "fact1Label": "On som",
+    "fact1Value": "Carrer de la Llibertat",
+    "fact2Label": "Especialitat",
+    "fact2Value": "Pesca esportiva",
+    "fact3Label": "Consell",
+    "fact3Value": "De qui hi pesca",
+    "fact4Label": "Material",
+    "fact4Value": "Per a tot nivell"
+  },
+  "features": {
+    "eyebrow": "Qué encontrarás",
+    "title": "Lo que hay en la tienda",
+    "lead": "Material para pescar desde la costa, desde tierra o desde embarcación, con lo que se usa de verdad en la comarca.",
+    "items": {
+      "p1": {
+        "title": "Cañas y carretes",
+        "text": "Desde conjuntos para empezar hasta material más técnico, elegidos para la pesca de aquí."
+      },
+      "p2": {
+        "title": "Hilos, anzuelos y plomos",
+        "text": "El consumible que hay que reponer a menudo, con las medidas que se usan en la zona."
+      },
+      "p3": {
+        "title": "Cebos",
+        "text": "Cebo vivo cuando lo hay y artificiales para las especies de la costa."
+      },
+      "p4": {
+        "title": "Accesorios",
+        "text": "Terminales, mosquetones, cajas, agujas y las herramientas que hacen falta junto al agua."
+      },
+      "p5": {
+        "title": "Permisos y normas",
+        "text": "Qué hace falta para pescar, qué especies están protegidas y qué tallas mínimas hay."
+      },
+      "p6": {
+        "title": "Para empezar",
+        "text": "Un conjunto básico que funciona, sin tener que comprar diez piezas por separado."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "Cómo comprar",
+    "title": "Entrar con una duda y salir con lo que hace falta",
+    "lead": "La tienda funciona como una conversación: primero se pregunta dónde y qué quieres pescar, después se elige el material.",
+    "note": "Si vienes por primera vez, trae una foto del sitio donde piensas pescar: ayuda a acertar el material.",
+    "items": {
+      "s1": {
+        "title": "Explicas dónde pescarás",
+        "text": "Costa, escollera, embarcación o río: cada sitio pide un material distinto."
+      },
+      "s2": {
+        "title": "Se elige el material",
+        "text": "Caña, carrete e hilo en función del tamaño del pez que buscas."
+      },
+      "s3": {
+        "title": "Se explican las normas",
+        "text": "Permisos, épocas y especies protegidas, para no tener problemas en el agua."
+      },
+      "s4": {
+        "title": "Te lo llevas",
+        "text": "Y si una pieza falla, se puede volver a buscar el recambio."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Detrás del mostrador",
+    "title": "El consejo es la mitad de la tienda",
+    "text": "El material de pesca es amplio y caro si se compra mal. La tienda tiene lo que se usa cada semana en la zona: cañas, carretes, hilos, anzuelos y cebos, y las piezas de recambio que siempre fallan.",
+    "note": "Si vienes con alguien que empieza, dilo: hay conjuntos básicos que salen mejor que comprar pieza por pieza.",
+    "chip1": "Cañas y carretes",
+    "chip2": "Cebos",
+    "chip3": "Hilos y anzuelos",
+    "chip4": "Permisos"
+  },
+  "reviews": {
+    "eyebrow": "Opiniones",
+    "title": "Lo que dicen los clientes",
+    "lead": "Opiniones publicadas en la ficha de Google de la tienda, reproducidas tal como las escribieron.",
+    "starsLabel": "{n} de 5 estrellas",
+    "reviewsWord": "opiniones",
+    "onGoogle": "en Google",
+    "readAll": "Leer todas las opiniones",
+    "items": {
+      "r1": {
+        "text": "Muy recomendable. Me aconsejaron todo lo que necesitaba para pescar con mi hija: qué cebos usar, qué cañas y carretes elegir, los permisos necesarios y qué especies están prohibidas y protegidas.",
+        "author": "Koldo Filipe",
+        "meta": "Hace un año",
+        "stars": 5
+      },
+      "r2": {
+        "text": "Una tienda de pesca muy buena, servicio excelente, y si tienes cualquier duda te ayudan con todo. También tienen cebo fresco y mucha variedad de cañas, carretes, plomos y anzuelos.",
+        "author": "Lucas Rojas Castro",
+        "meta": "Hace 7 meses",
+        "stars": 5
+      },
+      "r3": {
+        "text": "Tienen mucho material y nos han atendido muy bien, muy recomendable.",
+        "author": "Anna BM",
+        "meta": "Hace 3 meses",
+        "stars": 5
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "Pasa por la tienda o llama",
+    "lead": "Para saber si hay un cebo o una pieza concreta, el teléfono va bien. Para elegir material, merece la pena venir y hablarlo.",
+    "addressLabel": "Dirección",
+    "phoneNote": "Llamada directa a la tienda.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Ficha en Google",
+    "mapNote": "El mapa se carga cuando aceptas las cookies. También puedes abrir la ubicación directamente en Google Maps.",
+    "mapLoad": "Cargar el mapa",
+    "mapTitle": "Mapa con la ubicación de la tienda",
+    "ctaCall": "Llamar a la tienda",
+    "ctaDirections": "Indicaciones",
+    "whatsappCta": "Escribir por WhatsApp"
+  },
+  "footer": {
+    "tagline": "Tienda de pesca deportiva en la calle de la Llibertat, Vilanova i la Geltrú.",
+    "navTitle": "Secciones",
+    "contactTitle": "Contacto",
+    "legalTitle": "Información",
+    "siteLink": "Ficha en Google",
+    "legal": "Este sitio solo usa cookies analíticas, y solo si las aceptas. No hay publicidad ni perfiles de visitantes."
+  },
+  "meta": {
+    "title": "Oriol Miquel Pesca Esportiva · Pesca esportiva, amb qui la practica · Vilanova i la Geltrú",
+    "description": "Botiga de pesca esportiva al Carrer de la Llibertat, 132, Vilanova i la Geltrú. Canyes, carrets, esquers i tot el que cal per pescar al Garraf.",
+    "ogAlt": "Oriol Miquel Pesca Esportiva, botiga de pesca a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Pesca deportiva · Vilanova i la Geltrú"
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "accept": "Aceptar",
+    "reject": "Solo esenciales",
+    "text": "Usamos cookies analíticas para saber cómo se consulta el sitio. Puedes aceptarlas o quedarte solo con las esenciales."
+  },
+  "a11y": {
+    "langSwitch": "Cambio de idioma",
+    "menuToggle": "Abre el menú"
+  },
+  "offer": {
+    "kicker": "La hemos hecho a medida para tu negocio",
+    "title": "Solo tienes que decidir si la quieres.",
+    "lead": "",
+    "priceWasLabel": "Hacerla desde cero",
+    "priceWas": "800 – 1.800 € + mantenimiento",
+    "priceNowLabel": "Con nosotros",
+    "priceNow": "120 €",
+    "priceNowNote": "al año + IVA",
+    "priceEquiv": "",
+    "features": [
+      "Subdominio y hosting incluido",
+      "En catalán, castellano e inglés",
+      "Diseñado para móvil, tableta y ordenador",
+      "Con una selección de las mejores reseñas de tus clientes en Google"
+    ],
+    "until": "En línea hasta el",
+    "days": "Quedan {n} días",
+    "cta": "Me la quedo",
+    "ctaPhone": "Llama y quédate con ella",
+    "ctaMail": "Escríbenos y quédate con ella",
+    "contact": "Habla con alguien del equipo",
+    "call": "Llámanos",
+    "close": "Cerrar",
+    "pill": "¿Qué pasa con esta web?",
+    "foot": "{terms}",
+    "termsLabel": "Condiciones",
+    "termsHref": "https://websites.datarellie.com/conditions.html",
+    "barLead": "Tu web por"
   }
- },
- "menu": {
-  "eyebrow": "Cómo comprar",
-  "title": "Entrar con una duda y salir con lo que hace falta",
-  "lead": "La tienda funciona como una conversación: primero se pregunta dónde y qué quieres pescar, después se elige el material.",
-  "note": "Si vienes por primera vez, trae una foto del sitio donde piensas pescar: ayuda a acertar el material.",
-  "items": {
-   "s1": {
-    "title": "Explicas dónde pescarás",
-    "text": "Costa, escollera, embarcación o río: cada sitio pide un material distinto."
-   },
-   "s2": {
-    "title": "Se elige el material",
-    "text": "Caña, carrete e hilo en función del tamaño del pez que buscas."
-   },
-   "s3": {
-    "title": "Se explican las normas",
-    "text": "Permisos, épocas y especies protegidas, para no tener problemas en el agua."
-   },
-   "s4": {
-    "title": "Te lo llevas",
-    "text": "Y si una pieza falla, se puede volver a buscar el recambio."
-   }
-  }
- },
- "aside": {
-  "eyebrow": "Detrás del mostrador",
-  "title": "El consejo es la mitad de la tienda",
-  "text": "El material de pesca es amplio y caro si se compra mal. La tienda tiene lo que se usa cada semana en la zona: cañas, carretes, hilos, anzuelos y cebos, y las piezas de recambio que siempre fallan.",
-  "note": "Si vienes con alguien que empieza, dilo: hay conjuntos básicos que salen mejor que comprar pieza por pieza.",
-  "chip1": "Cañas y carretes",
-  "chip2": "Cebos",
-  "chip3": "Hilos y anzuelos",
-  "chip4": "Permisos"
- },
- "reviews": {
-  "eyebrow": "Opiniones",
-  "title": "Lo que dicen los clientes",
-  "lead": "Opiniones publicadas en la ficha de Google de la tienda, reproducidas tal como las escribieron.",
-  "starsLabel": "{n} de 5 estrellas",
-  "reviewsWord": "opiniones",
-  "onGoogle": "en Google",
-  "readAll": "Leer todas las opiniones",
-  "items": {
-   "r1": {
-    "text": "Muy recomendable. Me aconsejaron todo lo que necesitaba para pescar con mi hija: qué cebos usar, qué cañas y carretes elegir, los permisos necesarios y qué especies están prohibidas y protegidas.",
-    "author": "Koldo Filipe",
-    "meta": "Hace un año",
-    "stars": 5
-   },
-   "r2": {
-    "text": "Una tienda de pesca muy buena, servicio excelente, y si tienes cualquier duda te ayudan con todo. También tienen cebo fresco y mucha variedad de cañas, carretes, plomos y anzuelos.",
-    "author": "Lucas Rojas Castro",
-    "meta": "Hace 7 meses",
-    "stars": 5
-   },
-   "r3": {
-    "text": "Tienen mucho material y nos han atendido muy bien, muy recomendable.",
-    "author": "Anna BM",
-    "meta": "Hace 3 meses",
-    "stars": 5
-   }
-  }
- },
- "contact": {
-  "eyebrow": "Contacto",
-  "title": "Pasa por la tienda o llama",
-  "lead": "Para saber si hay un cebo o una pieza concreta, el teléfono va bien. Para elegir material, merece la pena venir y hablarlo.",
-  "addressLabel": "Dirección",
-  "phoneNote": "Llamada directa a la tienda.",
-  "plusCodeLabel": "Plus code",
-  "listingLabel": "Ficha en Google",
-  "mapNote": "El mapa se carga cuando aceptas las cookies. También puedes abrir la ubicación directamente en Google Maps.",
-  "mapLoad": "Cargar el mapa",
-  "mapTitle": "Mapa con la ubicación de la tienda",
-  "ctaCall": "Llamar a la tienda",
-  "ctaDirections": "Indicaciones",
-  "whatsappCta": "Escribir por WhatsApp"
- },
- "footer": {
-  "tagline": "Tienda de pesca deportiva en la calle de la Llibertat, Vilanova i la Geltrú.",
-  "navTitle": "Secciones",
-  "contactTitle": "Contacto",
-  "legalTitle": "Información",
-  "siteLink": "Ficha en Google",
-  "legal": "Este sitio solo usa cookies analíticas, y solo si las aceptas. No hay publicidad ni perfiles de visitantes."
- },
- "meta": {
-  "title": "Oriol Miquel Pesca Esportiva · Pesca esportiva, amb qui la practica · Vilanova i la Geltrú",
-  "description": "Botiga de pesca esportiva al Carrer de la Llibertat, 132, Vilanova i la Geltrú. Canyes, carrets, esquers i tot el que cal per pescar al Garraf.",
-  "ogAlt": "Oriol Miquel Pesca Esportiva, botiga de pesca a Vilanova i la Geltrú"
- },
- "brand": {
-  "sub": "Pesca deportiva · Vilanova i la Geltrú"
- },
- "cookies": {
-  "policy": "Cookies",
-  "accept": "Aceptar",
-  "reject": "Solo esenciales",
-  "text": "Usamos cookies analíticas para saber cómo se consulta el sitio. Puedes aceptarlas o quedarte solo con las esenciales."
- },
- "a11y": {
-  "langSwitch": "Cambio de idioma",
-  "menuToggle": "Abre el menú"
- },
- "offer": {
-  "kicker": "La hemos hecho a medida para tu negocio",
-  "title": "Solo tienes que decidir si la quieres.",
-  "lead": "",
-  "priceWasLabel": "Hacerla desde cero",
-  "priceWas": "800 – 1.800 € + mantenimiento",
-  "priceNowLabel": "Con nosotros",
-  "priceNow": "120 €",
-  "priceNowNote": "al año + IVA",
-  "priceEquiv": "Son 10 € al mes, todo incluido.",
-  "features": [
-   "Tu dirección, tu teléfono y tu horario, tal como son",
-   "Tus opiniones de Google, sin inventar ninguna",
-   "En catalán, castellano e inglés",
-   "Subdominio y hosting incluido",
-   "Diseñado para móvil, tableta y ordenador"
-  ],
-  "until": "En línea hasta el",
-  "days": "Quedan {n} días",
-  "cta": "Me la quedo",
-  "ctaPhone": "Llama y quédate con ella",
-  "ctaMail": "Escríbenos y quédate con ella",
-  "contact": "Habla con alguien del equipo",
-  "call": "Llámanos",
-  "close": "Cerrar",
-  "pill": "¿Qué pasa con esta web?",
-  "foot": "{terms}",
-  "termsLabel": "Condiciones",
-  "termsHref": "https://websites.datarellie.com/conditions.html",
-  "barLead": "Tu web por"
- }
 }

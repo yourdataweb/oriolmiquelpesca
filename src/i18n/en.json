@@ -1,213 +1,212 @@
 {
- "lang": "en",
- "locale": "en_GB",
- "ogLocale": "en_GB",
- "pathPrefix": "../",
- "countryName": "Spain",
- "brand_sub": "Pesca esportiva · Vilanova i la Geltrú",
- "nav": {
-  "s1": "The shop",
-  "s2": "What you'll find",
-  "s3": "How to buy",
-  "s4": "Behind the counter",
-  "s5": "Reviews",
-  "contact": "Contact",
-  "skip": "Skip to main content",
-  "label": "Main navigation"
- },
- "hero": {
-  "eyebrow": "Carrer de la Llibertat, 132 · Vilanova i la Geltrú",
-  "title": "Pesca esportiva, amb qui la practica",
-  "subtitle": "Rods, reels, bait and the advice of someone who fishes: the shop that explains what to use, what you may catch and what is not allowed.",
-  "ctaPrimary": "Call the shop",
-  "ctaSecondary": "Get directions",
-  "fact1": "Rods, reels and line",
-  "fact2": "Live and artificial bait",
-  "fact3": "Local fishing advice",
-  "viewOnGoogle": "See the Google listing",
-  "photoAlt": "Inside the fishing shop, with rods and reels",
-  "photoCredit": "Photo",
-  "headline": "Sea fishing, from people who fish"
- },
- "about": {
-  "eyebrow": "The shop",
-  "title": "A shop that tells you what to use",
-  "lead": "Oriol Miquel Pesca Esportiva is a fishing shop on Carrer de la Llibertat in Vilanova. It is the local reference for anyone fishing from the shore or from a boat.",
-  "body1": "This is not a place that sells gear and stops there. Come in with a question — which bait for this season, which rod to start with, what may be caught and what may not — and you get an answer based on what works on the Garraf coast, not on what the catalogue says.",
-  "body2": "That is exactly what customers mention: being told about permits, protected species and the kit a beginner actually needs, without being sold what they do not.",
-  "fact1Label": "On som",
-  "fact1Value": "Carrer de la Llibertat",
-  "fact2Label": "Especialitat",
-  "fact2Value": "Pesca esportiva",
-  "fact3Label": "Consell",
-  "fact3Value": "De qui hi pesca",
-  "fact4Label": "Material",
-  "fact4Value": "Per a tot nivell"
- },
- "features": {
-  "eyebrow": "What you'll find",
-  "title": "What the shop stocks",
-  "lead": "Gear for fishing from the shore, from land or from a boat, with what is genuinely used around here.",
-  "items": {
-   "p1": {
-    "title": "Rods and reels",
-    "text": "From starter sets to more technical gear, chosen for fishing in this area."
-   },
-   "p2": {
-    "title": "Line, hooks and weights",
-    "text": "The consumables that need replacing often, in the sizes used locally."
-   },
-   "p3": {
-    "title": "Bait",
-    "text": "Live bait when it is available, and artificials for the species off this coast."
-   },
-   "p4": {
-    "title": "Accessories",
-    "text": "Rigs, clips, boxes, needles and the tools needed beside the water."
-   },
-   "p5": {
-    "title": "Permits and rules",
-    "text": "What is needed to fish, which species are protected and what the minimum sizes are."
-   },
-   "p6": {
-    "title": "Getting started",
-    "text": "A basic set that works, instead of buying ten separate pieces."
-   }
+  "lang": "en",
+  "locale": "en_GB",
+  "ogLocale": "en_GB",
+  "pathPrefix": "../",
+  "countryName": "Spain",
+  "brand_sub": "Pesca esportiva · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "The shop",
+    "s2": "What you'll find",
+    "s3": "How to buy",
+    "s4": "Behind the counter",
+    "s5": "Reviews",
+    "contact": "Contact",
+    "skip": "Skip to main content",
+    "label": "Main navigation"
+  },
+  "hero": {
+    "eyebrow": "Carrer de la Llibertat, 132 · Vilanova i la Geltrú",
+    "title": "Pesca esportiva, amb qui la practica",
+    "subtitle": "Rods, reels, bait and the advice of someone who fishes: the shop that explains what to use, what you may catch and what is not allowed.",
+    "ctaPrimary": "Call the shop",
+    "ctaSecondary": "Get directions",
+    "fact1": "Rods, reels and line",
+    "fact2": "Live and artificial bait",
+    "fact3": "Local fishing advice",
+    "viewOnGoogle": "See the Google listing",
+    "photoAlt": "Inside the fishing shop, with rods and reels",
+    "photoCredit": "Photo",
+    "headline": "Sea fishing, from people who fish"
+  },
+  "about": {
+    "eyebrow": "The shop",
+    "title": "A shop that tells you what to use",
+    "lead": "Oriol Miquel Pesca Esportiva is a fishing shop on Carrer de la Llibertat in Vilanova. It is the local reference for anyone fishing from the shore or from a boat.",
+    "body1": "This is not a place that sells gear and stops there. Come in with a question — which bait for this season, which rod to start with, what may be caught and what may not — and you get an answer based on what works on the Garraf coast, not on what the catalogue says.",
+    "body2": "That is exactly what customers mention: being told about permits, protected species and the kit a beginner actually needs, without being sold what they do not.",
+    "fact1Label": "On som",
+    "fact1Value": "Carrer de la Llibertat",
+    "fact2Label": "Especialitat",
+    "fact2Value": "Pesca esportiva",
+    "fact3Label": "Consell",
+    "fact3Value": "De qui hi pesca",
+    "fact4Label": "Material",
+    "fact4Value": "Per a tot nivell"
+  },
+  "features": {
+    "eyebrow": "What you'll find",
+    "title": "What the shop stocks",
+    "lead": "Gear for fishing from the shore, from land or from a boat, with what is genuinely used around here.",
+    "items": {
+      "p1": {
+        "title": "Rods and reels",
+        "text": "From starter sets to more technical gear, chosen for fishing in this area."
+      },
+      "p2": {
+        "title": "Line, hooks and weights",
+        "text": "The consumables that need replacing often, in the sizes used locally."
+      },
+      "p3": {
+        "title": "Bait",
+        "text": "Live bait when it is available, and artificials for the species off this coast."
+      },
+      "p4": {
+        "title": "Accessories",
+        "text": "Rigs, clips, boxes, needles and the tools needed beside the water."
+      },
+      "p5": {
+        "title": "Permits and rules",
+        "text": "What is needed to fish, which species are protected and what the minimum sizes are."
+      },
+      "p6": {
+        "title": "Getting started",
+        "text": "A basic set that works, instead of buying ten separate pieces."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "How to buy",
+    "title": "Walk in with a question, leave with what you need",
+    "lead": "The shop works like a conversation: first where and what you want to catch, then the gear.",
+    "note": "If it is your first time, bring a photo of where you plan to fish: it helps get the gear right.",
+    "items": {
+      "s1": {
+        "title": "You say where you will fish",
+        "text": "Shore, breakwater, boat or river: each needs different gear."
+      },
+      "s2": {
+        "title": "The gear is chosen",
+        "text": "Rod, reel and line depending on the size of fish you are after."
+      },
+      "s3": {
+        "title": "The rules are explained",
+        "text": "Permits, seasons and protected species, so there are no surprises at the water."
+      },
+      "s4": {
+        "title": "You take it away",
+        "text": "And if a part fails, the replacement is a short walk away."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Behind the counter",
+    "title": "Advice is half the shop",
+    "text": "Fishing gear is broad and expensive if bought badly. The shop keeps what is used every week here: rods, reels, line, hooks and bait, plus the spare parts that always fail.",
+    "note": "If you are bringing someone who is starting out, say so: a basic set works out better than buying piece by piece.",
+    "chip1": "Rods and reels",
+    "chip2": "Bait",
+    "chip3": "Line and hooks",
+    "chip4": "Permits"
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "What customers say",
+    "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
+    "starsLabel": "{n} out of 5 stars",
+    "reviewsWord": "reviews",
+    "onGoogle": "on Google",
+    "readAll": "Read all reviews",
+    "items": {
+      "r1": {
+        "text": "Highly recommended. They told me everything I needed to fish with my daughter: which bait to use, which rods and reels to choose, the permits required, and which species are prohibited and protected.",
+        "author": "Koldo Filipe",
+        "meta": "a year ago",
+        "stars": 5
+      },
+      "r2": {
+        "text": "A very good fishing shop, excellent service, and if you have any doubt they help you with everything. They also have fresh bait and a wide variety of rods, reels, weights and hooks.",
+        "author": "Lucas Rojas Castro",
+        "meta": "7 months ago",
+        "stars": 5
+      },
+      "r3": {
+        "text": "They have a lot of gear and looked after us very well, highly recommended.",
+        "author": "Anna BM",
+        "meta": "3 months ago",
+        "stars": 5
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Drop by or call",
+    "lead": "To check whether a bait or a particular part is in, the phone works. To choose gear, it is worth coming in and talking it through.",
+    "addressLabel": "Address",
+    "phoneNote": "Direct line to the shop.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Google listing",
+    "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
+    "mapLoad": "Load the map",
+    "mapTitle": "Map showing the shop location",
+    "ctaCall": "Call the shop",
+    "ctaDirections": "Directions",
+    "whatsappCta": "Message on WhatsApp"
+  },
+  "footer": {
+    "tagline": "Sport fishing shop on Carrer de la Llibertat, Vilanova i la Geltrú.",
+    "navTitle": "Sections",
+    "contactTitle": "Contact",
+    "legalTitle": "Information",
+    "siteLink": "Google listing",
+    "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
+  },
+  "meta": {
+    "title": "Oriol Miquel Pesca Esportiva · Pesca esportiva, amb qui la practica · Vilanova i la Geltrú",
+    "description": "Botiga de pesca esportiva al Carrer de la Llibertat, 132, Vilanova i la Geltrú. Canyes, carrets, esquers i tot el que cal per pescar al Garraf.",
+    "ogAlt": "Oriol Miquel Pesca Esportiva, botiga de pesca a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Sport fishing · Vilanova i la Geltrú"
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "accept": "Accept",
+    "reject": "Essentials only",
+    "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
+  },
+  "a11y": {
+    "langSwitch": "Language switch",
+    "menuToggle": "Open the menu"
+  },
+  "offer": {
+    "kicker": "Made to measure for your business",
+    "title": "You only have to decide whether you want it.",
+    "lead": "",
+    "priceWasLabel": "Building it from scratch",
+    "priceWas": "€800 – 1,800 + maintenance",
+    "priceNowLabel": "With us",
+    "priceNow": "€120",
+    "priceNowNote": "a year + VAT",
+    "priceEquiv": "",
+    "features": [
+      "Subdomain and hosting included",
+      "In Catalan, Spanish and English",
+      "Designed for mobile, tablet and desktop",
+      "With a selection of your customers' best Google reviews"
+    ],
+    "until": "Online until",
+    "days": "{n} days left",
+    "cta": "I'll take it",
+    "ctaPhone": "Call and keep it",
+    "ctaMail": "Write and keep it",
+    "contact": "Talk to someone on the team",
+    "call": "Call us",
+    "close": "Close",
+    "pill": "What is this website?",
+    "foot": "{terms}",
+    "termsLabel": "Terms",
+    "termsHref": "https://websites.datarellie.com/conditions.html",
+    "barLead": "Your website for"
   }
- },
- "menu": {
-  "eyebrow": "How to buy",
-  "title": "Walk in with a question, leave with what you need",
-  "lead": "The shop works like a conversation: first where and what you want to catch, then the gear.",
-  "note": "If it is your first time, bring a photo of where you plan to fish: it helps get the gear right.",
-  "items": {
-   "s1": {
-    "title": "You say where you will fish",
-    "text": "Shore, breakwater, boat or river: each needs different gear."
-   },
-   "s2": {
-    "title": "The gear is chosen",
-    "text": "Rod, reel and line depending on the size of fish you are after."
-   },
-   "s3": {
-    "title": "The rules are explained",
-    "text": "Permits, seasons and protected species, so there are no surprises at the water."
-   },
-   "s4": {
-    "title": "You take it away",
-    "text": "And if a part fails, the replacement is a short walk away."
-   }
-  }
- },
- "aside": {
-  "eyebrow": "Behind the counter",
-  "title": "Advice is half the shop",
-  "text": "Fishing gear is broad and expensive if bought badly. The shop keeps what is used every week here: rods, reels, line, hooks and bait, plus the spare parts that always fail.",
-  "note": "If you are bringing someone who is starting out, say so: a basic set works out better than buying piece by piece.",
-  "chip1": "Rods and reels",
-  "chip2": "Bait",
-  "chip3": "Line and hooks",
-  "chip4": "Permits"
- },
- "reviews": {
-  "eyebrow": "Reviews",
-  "title": "What customers say",
-  "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
-  "starsLabel": "{n} out of 5 stars",
-  "reviewsWord": "reviews",
-  "onGoogle": "on Google",
-  "readAll": "Read all reviews",
-  "items": {
-   "r1": {
-    "text": "Highly recommended. They told me everything I needed to fish with my daughter: which bait to use, which rods and reels to choose, the permits required, and which species are prohibited and protected.",
-    "author": "Koldo Filipe",
-    "meta": "a year ago",
-    "stars": 5
-   },
-   "r2": {
-    "text": "A very good fishing shop, excellent service, and if you have any doubt they help you with everything. They also have fresh bait and a wide variety of rods, reels, weights and hooks.",
-    "author": "Lucas Rojas Castro",
-    "meta": "7 months ago",
-    "stars": 5
-   },
-   "r3": {
-    "text": "They have a lot of gear and looked after us very well, highly recommended.",
-    "author": "Anna BM",
-    "meta": "3 months ago",
-    "stars": 5
-   }
-  }
- },
- "contact": {
-  "eyebrow": "Contact",
-  "title": "Drop by or call",
-  "lead": "To check whether a bait or a particular part is in, the phone works. To choose gear, it is worth coming in and talking it through.",
-  "addressLabel": "Address",
-  "phoneNote": "Direct line to the shop.",
-  "plusCodeLabel": "Plus code",
-  "listingLabel": "Google listing",
-  "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
-  "mapLoad": "Load the map",
-  "mapTitle": "Map showing the shop location",
-  "ctaCall": "Call the shop",
-  "ctaDirections": "Directions",
-  "whatsappCta": "Message on WhatsApp"
- },
- "footer": {
-  "tagline": "Sport fishing shop on Carrer de la Llibertat, Vilanova i la Geltrú.",
-  "navTitle": "Sections",
-  "contactTitle": "Contact",
-  "legalTitle": "Information",
-  "siteLink": "Google listing",
-  "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
- },
- "meta": {
-  "title": "Oriol Miquel Pesca Esportiva · Pesca esportiva, amb qui la practica · Vilanova i la Geltrú",
-  "description": "Botiga de pesca esportiva al Carrer de la Llibertat, 132, Vilanova i la Geltrú. Canyes, carrets, esquers i tot el que cal per pescar al Garraf.",
-  "ogAlt": "Oriol Miquel Pesca Esportiva, botiga de pesca a Vilanova i la Geltrú"
- },
- "brand": {
-  "sub": "Sport fishing · Vilanova i la Geltrú"
- },
- "cookies": {
-  "policy": "Cookies",
-  "accept": "Accept",
-  "reject": "Essentials only",
-  "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
- },
- "a11y": {
-  "langSwitch": "Language switch",
-  "menuToggle": "Open the menu"
- },
- "offer": {
-  "kicker": "Made to measure for your business",
-  "title": "You only have to decide whether you want it.",
-  "lead": "",
-  "priceWasLabel": "Building it from scratch",
-  "priceWas": "€800 – 1,800 + maintenance",
-  "priceNowLabel": "With us",
-  "priceNow": "€120",
-  "priceNowNote": "a year + VAT",
-  "priceEquiv": "That is €10 a month, all included.",
-  "features": [
-   "Your address, phone and opening hours, exactly as they are",
-   "Your real Google reviews, nothing invented",
-   "In Catalan, Spanish and English",
-   "Subdomain and hosting included",
-   "Designed for mobile, tablet and desktop"
-  ],
-  "until": "Online until",
-  "days": "{n} days left",
-  "cta": "I'll take it",
-  "ctaPhone": "Call and keep it",
-  "ctaMail": "Write and keep it",
-  "contact": "Talk to someone on the team",
-  "call": "Call us",
-  "close": "Close",
-  "pill": "What is this website?",
-  "foot": "{terms}",
-  "termsLabel": "Terms",
-  "termsHref": "https://websites.datarellie.com/conditions.html",
-  "barLead": "Your website for"
- }
 }
