@@ -1,210 +1,211 @@
 {
-  "lang": "ca",
-  "locale": "ca_ES",
-  "ogLocale": "ca_ES",
-  "pathPrefix": "./",
-  "countryName": "Espanya",
-  "brand_sub": "Pesca esportiva · Vilanova i la Geltrú",
-  "nav": {
-    "s1": "La botiga",
-    "s2": "Què hi trobaràs",
-    "s3": "Com comprar",
-    "s4": "Darrere el taulell",
-    "s5": "Opinions",
-    "contact": "Contacte",
-    "skip": "Ves al contingut principal",
-    "label": "Navegació principal"
-  },
-  "hero": {
-    "eyebrow": "Carrer de la Llibertat, 132 · Vilanova i la Geltrú",
-    "title": "Pesca esportiva, amb qui la practica",
-    "subtitle": "Canyes, carrets, esquers i el consell de qui pesca: la botiga on s'explica què fer servir, què es pot pescar i què està prohibit.",
-    "ctaPrimary": "Trucar a la botiga",
-    "ctaSecondary": "Com arribar-hi",
-    "fact1": "Canyes, carrets i fils",
-    "fact2": "Esquers vius i artificials",
-    "fact3": "Consell de pesca a la zona",
-    "viewOnGoogle": "Veure la fitxa a Google",
-    "photoAlt": "Interior de la botiga de pesca, amb canyes i carrets",
-    "photoCredit": "Foto"
-  },
-  "about": {
-    "eyebrow": "La botiga",
-    "title": "Una botiga que et diu què fer servir",
-    "lead": "Oriol Miquel Pesca Esportiva és una botiga de pesca al Carrer de la Llibertat, a Vilanova. És la referència de la comarca per a qui pesca des de la costa o des de terra.",
-    "body1": "Aquí no es ven material i prou. Si arribes amb un dubte —quin esquer per a aquesta època, quina canya per començar, què es pot pescar i què no—, se't respon amb el que funciona a la costa del Garraf, no amb el que diu el catàleg.",
-    "body2": "Els clients en destaquen justament això: que t'expliquen els permisos, les espècies protegides i el material que necessita un principiant, sense vendre-li el que no li cal.",
-    "fact1Label": "On som",
-    "fact1Value": "Carrer de la Llibertat",
-    "fact2Label": "Especialitat",
-    "fact2Value": "Pesca esportiva",
-    "fact3Label": "Consell",
-    "fact3Value": "De qui hi pesca",
-    "fact4Label": "Material",
-    "fact4Value": "Per a tot nivell"
-  },
-  "features": {
-    "eyebrow": "Què hi trobaràs",
-    "title": "El que hi ha a la botiga",
-    "lead": "Material per pescar des de la costa, des de terra o des d'embarcació, amb el que es fa servir de veritat a la comarca.",
-    "items": {
-      "p1": {
-        "title": "Canyes i carrets",
-        "text": "Des de conjunts per començar fins a material més tècnic, triats per a la pesca d'aquí."
-      },
-      "p2": {
-        "title": "Fils, hams i ploms",
-        "text": "El consumible que s'ha de reposar sovint, amb les mides que es fan servir a la zona."
-      },
-      "p3": {
-        "title": "Esquers",
-        "text": "Esquer viu quan n'hi ha i artificials per a les espècies de la costa."
-      },
-      "p4": {
-        "title": "Accessoris",
-        "text": "Caps, mosquetons, caixes, agulles i les eines que fan falta al costat de l'aigua."
-      },
-      "p5": {
-        "title": "Permisos i normes",
-        "text": "Què cal per pescar, quines espècies estan protegides i quines mides mínimes hi ha."
-      },
-      "p6": {
-        "title": "Per començar",
-        "text": "Un conjunt bàsic que funciona, sense haver de comprar deu peces per separat."
-      }
-    }
-  },
-  "menu": {
-    "eyebrow": "Com comprar",
-    "title": "Entrar amb un dubte i sortir amb el que cal",
-    "lead": "La botiga funciona com una conversa: primer es pregunta on i què vols pescar, després es tria el material.",
-    "note": "Si vens per primer cop, porta una foto del lloc on penses pescar: ajuda a encertar el material.",
-    "items": {
-      "s1": {
-        "title": "Expliques on pescaràs",
-        "text": "Costa, escullera, embarcació o riu: cada lloc demana un material diferent."
-      },
-      "s2": {
-        "title": "Es tria el material",
-        "text": "Canya, carret i fil en funció de la mida del peix que busques."
-      },
-      "s3": {
-        "title": "S'expliquen les normes",
-        "text": "Permisos, èpoques i espècies protegides, per no tenir problemes a l'aigua."
-      },
-      "s4": {
-        "title": "T'ho emportes",
-        "text": "I si una peça falla, es pot tornar a buscar el recanvi."
-      }
-    }
-  },
-  "aside": {
-    "eyebrow": "Darrere el taulell",
-    "title": "El consell és la meitat de la botiga",
-    "text": "El material de pesca és ampli i car si es compra malament. La botiga té el que es fa servir cada setmana a la zona: canyes, carrets, fils, ham i esquers, i les peces de recanvi que sempre fallen.",
-    "note": "Si vens amb algú que comença, digues-ho: hi ha conjunts bàsics que surten més bé que comprar peça per peça.",
-    "chip1": "Canyes i carrets",
-    "chip2": "Esquers",
-    "chip3": "Fils i hams",
-    "chip4": "Permisos"
-  },
-  "reviews": {
-    "eyebrow": "Opinions",
-    "title": "El que diuen els clients",
-    "lead": "Opinions publicades a la fitxa de Google de la botiga, reproduïdes tal com les van escriure.",
-    "starsLabel": "{n} de 5 estrelles",
-    "reviewsWord": "opinions",
-    "onGoogle": "a Google",
-    "readAll": "Llegir totes les opinions",
-    "items": {
-      "r1": {
-        "text": "Molt recomanable. Em van aconsellar tot el que necessitava per pescar amb la meva filla: quins esquers fer servir, quines canyes i carrets triar, els permisos necessaris i quines espècies estan prohibides i protegides.",
-        "author": "Koldo Filipe",
-        "meta": "Fa un any",
-        "stars": "5"
-      },
-      "r2": {
-        "text": "Una botiga de pesca molt bona, servei excel·lent, i si tens qualsevol dubte t'ajuden amb tot. També tenen esquer fresc i molta varietat de canyes, carrets, ploms i hams.",
-        "author": "Lucas Rojas Castro",
-        "meta": "Fa 7 mesos",
-        "stars": "5"
-      },
-      "r3": {
-        "text": "Tenen molt de material i ens han atès molt bé, molt recomanable.",
-        "author": "Anna BM",
-        "meta": "Fa 3 mesos",
-        "stars": "5"
-      }
-    }
-  },
-  "contact": {
-    "eyebrow": "Contacte",
-    "title": "Passa per la botiga o truca",
-    "lead": "Per saber si hi ha un esquer o una peça concreta, el telèfon va bé. Per triar material, val la pena venir i parlar-ne.",
-    "addressLabel": "Adreça",
-    "phoneNote": "Trucada directa a la botiga.",
-    "plusCodeLabel": "Plus code",
-    "listingLabel": "Fitxa a Google",
-    "mapNote": "El mapa es carrega quan acceptes les galetes. També pots obrir la ubicació directament a Google Maps.",
-    "mapLoad": "Carregar el mapa",
-    "mapTitle": "Mapa amb la ubicació de la botiga",
-    "ctaCall": "Trucar a la botiga",
-    "ctaDirections": "Indicacions",
-    "whatsappCta": "Escriure per WhatsApp"
-  },
-  "footer": {
-    "tagline": "Botiga de pesca esportiva al Carrer de la Llibertat, Vilanova i la Geltrú.",
-    "navTitle": "Seccions",
-    "contactTitle": "Contacte",
-    "legalTitle": "Informació",
-    "siteLink": "Fitxa a Google",
-    "legal": "Aquest lloc només fa servir galetes analítiques, i només si les accepta. No hi ha publicitat ni perfils de visitants."
-  },
-  "meta": {
-    "title": "Oriol Miquel Pesca Esportiva · Pesca esportiva, amb qui la practica · Vilanova i la Geltrú",
-    "description": "Botiga de pesca esportiva al Carrer de la Llibertat, 132, Vilanova i la Geltrú. Canyes, carrets, esquers i tot el que cal per pescar al Garraf.",
-    "ogAlt": "Oriol Miquel Pesca Esportiva, botiga de pesca a Vilanova i la Geltrú"
-  },
-  "brand": {
-    "sub": "Pesca esportiva · Vilanova i la Geltrú"
-  },
-  "cookies": {
-    "policy": "Galetes",
-    "accept": "Acceptar",
-    "reject": "Només essencials",
-    "text": "Fem servir galetes analítiques per saber com es consulta el lloc. Pot acceptar-les o quedar-se només amb les essencials."
-  },
-  "a11y": {
-    "langSwitch": "Canvi d'idioma",
-    "menuToggle": "Obre el menú"
-  },
-  "offer": {
-    "kicker": "L'hem feta per al teu negoci",
-    "title": "Només has de decidir si la vols.",
-    "lead": "",
-    "priceWasLabel": "Fer-la des de zero",
-    "priceWas": "800 – 1.800 € + manteniment",
-    "priceNowLabel": "Amb nosaltres",
-    "priceNow": "120 €",
-    "priceNowNote": "l'any + IVA",
-    "priceEquiv": "Són 10 € al mes, tot inclòs.",
-    "features": [
-      "Tres idiomes: català, castellà i anglès",
-      "Preparada per a Google i per als assistents d'IA",
-      "Les teves opinions reals de Google, ja incloses",
-      "Feta per al mòbil, la tauleta i l'ordinador"
-    ],
-    "until": "En línia fins al",
-    "days": "Queden {n} dies",
-    "cta": "Me la quedo",
-    "ctaPhone": "Truca i queda-te-la",
-    "ctaMail": "Escriu-nos i queda-te-la",
-    "contact": "Parla amb algú de l'equip",
-    "call": "Truca'ns",
-    "close": "Tanca",
-    "pill": "Què passa amb aquesta web?",
-    "foot": "Pagament segur. {terms}. Si no la vols, la retirem quan acabi el període sense cap cost.",
-    "termsLabel": "Condicions",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+ "lang": "ca",
+ "locale": "ca_ES",
+ "ogLocale": "ca_ES",
+ "pathPrefix": "./",
+ "countryName": "Espanya",
+ "brand_sub": "Pesca esportiva · Vilanova i la Geltrú",
+ "nav": {
+  "s1": "La botiga",
+  "s2": "Què hi trobaràs",
+  "s3": "Com comprar",
+  "s4": "Darrere el taulell",
+  "s5": "Opinions",
+  "contact": "Contacte",
+  "skip": "Ves al contingut principal",
+  "label": "Navegació principal"
+ },
+ "hero": {
+  "eyebrow": "Carrer de la Llibertat, 132 · Vilanova i la Geltrú",
+  "title": "Pesca esportiva, amb qui la practica",
+  "subtitle": "Canyes, carrets, esquers i el consell de qui pesca: la botiga on s'explica què fer servir, què es pot pescar i què està prohibit.",
+  "ctaPrimary": "Trucar a la botiga",
+  "ctaSecondary": "Com arribar-hi",
+  "fact1": "Canyes, carrets i fils",
+  "fact2": "Esquers vius i artificials",
+  "fact3": "Consell de pesca a la zona",
+  "viewOnGoogle": "Veure la fitxa a Google",
+  "photoAlt": "Interior de la botiga de pesca, amb canyes i carrets",
+  "photoCredit": "Foto"
+ },
+ "about": {
+  "eyebrow": "La botiga",
+  "title": "Una botiga que et diu què fer servir",
+  "lead": "Oriol Miquel Pesca Esportiva és una botiga de pesca al Carrer de la Llibertat, a Vilanova. És la referència de la comarca per a qui pesca des de la costa o des de terra.",
+  "body1": "Aquí no es ven material i prou. Si arribes amb un dubte —quin esquer per a aquesta època, quina canya per començar, què es pot pescar i què no—, se't respon amb el que funciona a la costa del Garraf, no amb el que diu el catàleg.",
+  "body2": "Els clients en destaquen justament això: que t'expliquen els permisos, les espècies protegides i el material que necessita un principiant, sense vendre-li el que no li cal.",
+  "fact1Label": "On som",
+  "fact1Value": "Carrer de la Llibertat",
+  "fact2Label": "Especialitat",
+  "fact2Value": "Pesca esportiva",
+  "fact3Label": "Consell",
+  "fact3Value": "De qui hi pesca",
+  "fact4Label": "Material",
+  "fact4Value": "Per a tot nivell"
+ },
+ "features": {
+  "eyebrow": "Què hi trobaràs",
+  "title": "El que hi ha a la botiga",
+  "lead": "Material per pescar des de la costa, des de terra o des d'embarcació, amb el que es fa servir de veritat a la comarca.",
+  "items": {
+   "p1": {
+    "title": "Canyes i carrets",
+    "text": "Des de conjunts per començar fins a material més tècnic, triats per a la pesca d'aquí."
+   },
+   "p2": {
+    "title": "Fils, hams i ploms",
+    "text": "El consumible que s'ha de reposar sovint, amb les mides que es fan servir a la zona."
+   },
+   "p3": {
+    "title": "Esquers",
+    "text": "Esquer viu quan n'hi ha i artificials per a les espècies de la costa."
+   },
+   "p4": {
+    "title": "Accessoris",
+    "text": "Caps, mosquetons, caixes, agulles i les eines que fan falta al costat de l'aigua."
+   },
+   "p5": {
+    "title": "Permisos i normes",
+    "text": "Què cal per pescar, quines espècies estan protegides i quines mides mínimes hi ha."
+   },
+   "p6": {
+    "title": "Per començar",
+    "text": "Un conjunt bàsic que funciona, sense haver de comprar deu peces per separat."
+   }
   }
+ },
+ "menu": {
+  "eyebrow": "Com comprar",
+  "title": "Entrar amb un dubte i sortir amb el que cal",
+  "lead": "La botiga funciona com una conversa: primer es pregunta on i què vols pescar, després es tria el material.",
+  "note": "Si vens per primer cop, porta una foto del lloc on penses pescar: ajuda a encertar el material.",
+  "items": {
+   "s1": {
+    "title": "Expliques on pescaràs",
+    "text": "Costa, escullera, embarcació o riu: cada lloc demana un material diferent."
+   },
+   "s2": {
+    "title": "Es tria el material",
+    "text": "Canya, carret i fil en funció de la mida del peix que busques."
+   },
+   "s3": {
+    "title": "S'expliquen les normes",
+    "text": "Permisos, èpoques i espècies protegides, per no tenir problemes a l'aigua."
+   },
+   "s4": {
+    "title": "T'ho emportes",
+    "text": "I si una peça falla, es pot tornar a buscar el recanvi."
+   }
+  }
+ },
+ "aside": {
+  "eyebrow": "Darrere el taulell",
+  "title": "El consell és la meitat de la botiga",
+  "text": "El material de pesca és ampli i car si es compra malament. La botiga té el que es fa servir cada setmana a la zona: canyes, carrets, fils, ham i esquers, i les peces de recanvi que sempre fallen.",
+  "note": "Si vens amb algú que comença, digues-ho: hi ha conjunts bàsics que surten més bé que comprar peça per peça.",
+  "chip1": "Canyes i carrets",
+  "chip2": "Esquers",
+  "chip3": "Fils i hams",
+  "chip4": "Permisos"
+ },
+ "reviews": {
+  "eyebrow": "Opinions",
+  "title": "El que diuen els clients",
+  "lead": "Opinions publicades a la fitxa de Google de la botiga, reproduïdes tal com les van escriure.",
+  "starsLabel": "{n} de 5 estrelles",
+  "reviewsWord": "opinions",
+  "onGoogle": "a Google",
+  "readAll": "Llegir totes les opinions",
+  "items": {
+   "r1": {
+    "text": "Molt recomanable. Em van aconsellar tot el que necessitava per pescar amb la meva filla: quins esquers fer servir, quines canyes i carrets triar, els permisos necessaris i quines espècies estan prohibides i protegides.",
+    "author": "Koldo Filipe",
+    "meta": "Fa un any",
+    "stars": "5"
+   },
+   "r2": {
+    "text": "Una botiga de pesca molt bona, servei excel·lent, i si tens qualsevol dubte t'ajuden amb tot. També tenen esquer fresc i molta varietat de canyes, carrets, ploms i hams.",
+    "author": "Lucas Rojas Castro",
+    "meta": "Fa 7 mesos",
+    "stars": "5"
+   },
+   "r3": {
+    "text": "Tenen molt de material i ens han atès molt bé, molt recomanable.",
+    "author": "Anna BM",
+    "meta": "Fa 3 mesos",
+    "stars": "5"
+   }
+  }
+ },
+ "contact": {
+  "eyebrow": "Contacte",
+  "title": "Passa per la botiga o truca",
+  "lead": "Per saber si hi ha un esquer o una peça concreta, el telèfon va bé. Per triar material, val la pena venir i parlar-ne.",
+  "addressLabel": "Adreça",
+  "phoneNote": "Trucada directa a la botiga.",
+  "plusCodeLabel": "Plus code",
+  "listingLabel": "Fitxa a Google",
+  "mapNote": "El mapa es carrega quan acceptes les galetes. També pots obrir la ubicació directament a Google Maps.",
+  "mapLoad": "Carregar el mapa",
+  "mapTitle": "Mapa amb la ubicació de la botiga",
+  "ctaCall": "Trucar a la botiga",
+  "ctaDirections": "Indicacions",
+  "whatsappCta": "Escriure per WhatsApp"
+ },
+ "footer": {
+  "tagline": "Botiga de pesca esportiva al Carrer de la Llibertat, Vilanova i la Geltrú.",
+  "navTitle": "Seccions",
+  "contactTitle": "Contacte",
+  "legalTitle": "Informació",
+  "siteLink": "Fitxa a Google",
+  "legal": "Aquest lloc només fa servir galetes analítiques, i només si les accepta. No hi ha publicitat ni perfils de visitants."
+ },
+ "meta": {
+  "title": "Oriol Miquel Pesca Esportiva · Pesca esportiva, amb qui la practica · Vilanova i la Geltrú",
+  "description": "Botiga de pesca esportiva al Carrer de la Llibertat, 132, Vilanova i la Geltrú. Canyes, carrets, esquers i tot el que cal per pescar al Garraf.",
+  "ogAlt": "Oriol Miquel Pesca Esportiva, botiga de pesca a Vilanova i la Geltrú"
+ },
+ "brand": {
+  "sub": "Pesca esportiva · Vilanova i la Geltrú"
+ },
+ "cookies": {
+  "policy": "Galetes",
+  "accept": "Acceptar",
+  "reject": "Només essencials",
+  "text": "Fem servir galetes analítiques per saber com es consulta el lloc. Pot acceptar-les o quedar-se només amb les essencials."
+ },
+ "a11y": {
+  "langSwitch": "Canvi d'idioma",
+  "menuToggle": "Obre el menú"
+ },
+ "offer": {
+  "kicker": "L'hem fet a mida per al teu negoci",
+  "title": "Només has de decidir si la vols.",
+  "lead": "",
+  "priceWasLabel": "Fer-la des de zero",
+  "priceWas": "800 – 1.800 € + manteniment",
+  "priceNowLabel": "Amb nosaltres",
+  "priceNow": "120 €",
+  "priceNowNote": "l'any + IVA",
+  "priceEquiv": "Són 10 € al mes, tot inclòs.",
+  "features": [
+   "La teva adreça, el telèfon i el teu horari, tal com són",
+   "Les teves opinions de Google, sense inventar-ne cap",
+   "En català, castellà i anglès",
+   "Subdomini i hosting inclòs",
+   "Dissenyat per a mòbil, tauleta i ordinador"
+  ],
+  "until": "En línia fins al",
+  "days": "Queden {n} dies",
+  "cta": "Me la quedo",
+  "ctaPhone": "Truca i queda-te-la",
+  "ctaMail": "Escriu-nos i queda-te-la",
+  "contact": "Parla amb algú de l'equip",
+  "call": "Truca'ns",
+  "close": "Tanca",
+  "pill": "Què passa amb aquesta web?",
+  "foot": "{terms}",
+  "termsLabel": "Condicions",
+  "termsHref": "https://websites.datarellie.com/conditions.html"
+ }
 }
