@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://oriolmiquelpesca.vilanovailageltru.info/sitemap.xml
+Sitemap: https://oriol-miquel-pesca-esportiva.vilanovailageltru.info/sitemap.xml

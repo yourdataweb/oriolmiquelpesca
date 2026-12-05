@@ -47,11 +47,11 @@ La botiga funciona com una conversa: primer es pregunta on i què vols pescar, d
 
 ## Languages
 
-- [Català](https://oriolmiquelpesca.vilanovailageltru.info/) — default
-- [Español](https://oriolmiquelpesca.vilanovailageltru.info/es/)
-- [English](https://oriolmiquelpesca.vilanovailageltru.info/en/)
+- [Català](https://oriol-miquel-pesca-esportiva.vilanovailageltru.info/) — default
+- [Español](https://oriol-miquel-pesca-esportiva.vilanovailageltru.info/es/)
+- [English](https://oriol-miquel-pesca-esportiva.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://oriolmiquelpesca.vilanovailageltru.info
-- Sitemap: https://oriolmiquelpesca.vilanovailageltru.info/sitemap.xml
+- Home: https://oriol-miquel-pesca-esportiva.vilanovailageltru.info
+- Sitemap: https://oriol-miquel-pesca-esportiva.vilanovailageltru.info/sitemap.xml

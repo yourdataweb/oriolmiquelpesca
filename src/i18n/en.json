@@ -4,7 +4,7 @@
   "ogLocale": "en_GB",
   "pathPrefix": "../",
   "countryName": "Spain",
-  "brand_sub": "Pesca esportiva · Vilanova i la Geltrú",
+  "brand_sub": "Sport fishing · Vilanova i la Geltrú",
   "nav": {
     "s1": "The shop",
     "s2": "What you'll find",
@@ -17,7 +17,7 @@
   },
   "hero": {
     "eyebrow": "Carrer de la Llibertat, 132 · Vilanova i la Geltrú",
-    "title": "Pesca esportiva, amb qui la practica",
+    "title": "Sea fishing, with people who fish",
     "subtitle": "Rods, reels, bait and the advice of someone who fishes: the shop that explains what to use, what you may catch and what is not allowed.",
     "ctaPrimary": "Call the shop",
     "ctaSecondary": "Get directions",
@@ -35,14 +35,14 @@
     "lead": "Oriol Miquel Pesca Esportiva is a fishing shop on Carrer de la Llibertat in Vilanova. It is the local reference for anyone fishing from the shore or from a boat.",
     "body1": "This is not a place that sells gear and stops there. Come in with a question — which bait for this season, which rod to start with, what may be caught and what may not — and you get an answer based on what works on the Garraf coast, not on what the catalogue says.",
     "body2": "That is exactly what customers mention: being told about permits, protected species and the kit a beginner actually needs, without being sold what they do not.",
-    "fact1Label": "On som",
+    "fact1Label": "Where we are",
     "fact1Value": "Carrer de la Llibertat",
-    "fact2Label": "Especialitat",
-    "fact2Value": "Pesca esportiva",
-    "fact3Label": "Consell",
-    "fact3Value": "De qui hi pesca",
-    "fact4Label": "Material",
-    "fact4Value": "Per a tot nivell",
+    "fact2Label": "Speciality",
+    "fact2Value": "Sea fishing",
+    "fact3Label": "Advice",
+    "fact3Value": "From people who fish",
+    "fact4Label": "Materials",
+    "fact4Value": "For every level",
     "illustrationAlt": "Illustration of a shop with stocked shelves and a counter"
   },
   "features": {
@@ -163,9 +163,9 @@
     "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
   },
   "meta": {
-    "title": "Oriol Miquel Pesca Esportiva · Pesca esportiva, amb qui la practica · Vilanova i la Geltrú",
-    "description": "Botiga de pesca esportiva al Carrer de la Llibertat, 132, Vilanova i la Geltrú. Canyes, carrets, esquers i tot el que cal per pescar al Garraf.",
-    "ogAlt": "Oriol Miquel Pesca Esportiva, botiga de pesca a Vilanova i la Geltrú"
+    "title": "Oriol Miquel Pesca Esportiva · Sea fishing, with people who fish · Vilanova i la Geltrú",
+    "description": "Sea fishing shop at Carrer de la Llibertat, 132, Vilanova i la Geltrú. Rods, reels, baits and everything you need to fish the Garraf.",
+    "ogAlt": "Oriol Miquel Pesca Esportiva, fishing shop in Vilanova i la Geltrú"
   },
   "brand": {
     "sub": "Sport fishing · Vilanova i la Geltrú"
@@ -189,7 +189,7 @@
     "priceNowLabel": "With us",
     "priceNow": "€120",
     "priceNowNote": "a year + VAT",
-    "priceEquiv": "That is €10 a month, all included.",
+    "priceEquiv": "",
     "features": [
       "Three languages: Catalan, Spanish and English",
       "Ready for Google and for AI assistants",
@@ -207,6 +207,6 @@
     "pill": "What is this website?",
     "foot": "Secure payment. {terms}. If you do not want it, we take it down when the period ends at no cost.",
     "termsLabel": "Terms",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }
